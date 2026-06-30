@@ -1,0 +1,51 @@
+### 新增
+POST http://localhost:4004/odata/v4/employee/Employees
+Content-Type: application/json
+
+{
+    "ID": 1,
+    "name": "Boa",
+    "age": 19,
+    "department_ID": 1,
+    "email": "boa@test.com"
+}
+
+### 新增邮箱error
+POST http://localhost:4004/odata/v4/employee/Employees
+Content-Type: application/json
+
+{
+    "ID": 5,
+    "name": "Ciao",
+    "age": 19,
+    "department_ID": 1,
+    "email": "bob"
+}
+
+### 新增年龄error
+POST http://localhost:4004/odata/v4/employee/Employees
+Content-Type: application/json
+
+{
+    "ID": 6,
+    "name": "Ciao",
+    "age": 10,
+    "department_ID": 1,
+    "email": "Ciao@test.com"
+}
+
+### 查询
+GET http://localhost:4004/odata/v4/employee/Employees
+
+### 修改
+PATCH http://localhost:4004/odata/v4/employee/Employees(4)
+Content-Type: application/json
+
+{
+    "department": "Adddting"
+}
+### 删除
+DELETE http://localhost:4004/odata/v4/employee/Employees(4)
+
+### 查找
+GET http://localhost:4004/odata/v4/employee/Employees?$expand=department
