@@ -132,8 +132,7 @@ annotate service.Employees with @(
         { Value: age },
         { Value: department_ID },
         { Value: email }
-    ],
-    
+    ],    
 
     UI.SelectionFields: [
         name,
