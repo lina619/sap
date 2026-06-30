@@ -134,6 +134,7 @@ annotate service.Employees with @(
         { Value: email }
     ],    
 
+
     UI.SelectionFields: [
         name,
         email,
